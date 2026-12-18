@@ -1,0 +1,139 @@
+OK  PrintWindow JPEG + unchanged image
+OK  changed image
+OK  exclude PiCo process
+OK  smooth size + reaction
+OK  drag + local response
+OK  slow release
+turns=7 dizzy=True green=1 held=True
+OK  shake
+OK  dizziness
+OK  escape direction
+OK  throw
+OK  wall bounce + squash
+OK  physics stops
+OK  fake death
+OK  speech continues during death
+OK  pause after voice
+OK  revival
+OK  bin collision
+OK  bin entry
+OK  3 unique complaints
+OK  lid + gesture
+OK  bin exit
+OK  jealousy
+OK  jealous return
+OK  insult + gesture
+OK  extreme chat
+OK  voice command mute
+OK  anger cap + peak
+OK  anger decay
+OK  activity available for scheduled comment
+OK  no unscheduled speech
+OK  own rotation and substitutions
+OK  named situation
+OK  line persistence
+OK  automatic
+OK  mostly automatic mix
+OK  exhausted laugh
+OK  exhausted rage
+OK  exhausted finger
+OK  exhausted peak
+OK  exhausted drag
+OK  exhausted carry
+OK  exhausted land
+OK  exhausted corner
+OK  exhausted shake
+OK  exhausted dizzy
+OK  exhausted fly
+OK  exhausted impact
+OK  exhausted rise
+OK  exhausted escape
+OK  exhausted dodge
+OK  exhausted panic
+OK  exhausted dropIn
+OK  exhausted bin
+OK  exhausted banana
+OK  exhausted small
+OK  exhausted big
+OK  exhausted walk
+OK  exhausted phone
+OK  exhausted bored
+OK  exhausted sleep
+OK  exhausted sit
+OK  exhausted fall
+OK  exhausted palm
+OK  exhausted hello
+OK  exhausted back
+OK  exhausted exit
+OK  exhausted name
+OK  exhausted style
+OK  exhausted mute
+OK  exhausted jealous
+OK  exhausted return
+OK  unique lines 286 in 36 situations, including reload
+OK  35 clicks, no duplicates
+OK  punctuation and case
+OK  Chill mode
+OK  voice started
+OK  death leaves SAPI running
+OK  SAPI finished
+OK  voice PCM Microsoft Filip - Slovak (Slovakia) 142008
+OK  pause after voice
+OK  5 menu choices, label and close
+OK  3 wash controls
+OK  program 1 + amok
+OK  duration 5
+OK  wash exit 1
+OK  dry and full size
+OK  program 2 + amok
+OK  duration 10
+OK  wash exit 2
+OK  dry and full size
+OK  program 3 + amok
+OK  duration 15
+OK  wash exit 3
+OK  dry and full size
+OK  switch during wash
+OK  half frozen
+OK  ice after five seconds
+OK  ice bounce and spin
+OK  four clicks
+OK  fifth click
+OK  natural thaw
+OK  cup prepared
+OK  coffee 1
+OK  coffee motion 1
+OK  coffee 2
+OK  coffee motion 2
+OK  coffee 3
+OK  coffee motion 3
+OK  coffee 4
+OK  coffee motion 4
+OK  coffee 5
+OK  coffee motion 5
+OK  caffeine before deadline
+OK  coffee crash and sleep
+OK  gate speed direction rotation
+OK  third warp
+OK  HELP after 10
+OK  phone after 20
+OK  grab out
+OK  portal collision
+OK  continuous vertical portal flight through 25 passages
+OK  saved mode and gates
+OK  escape cleanup
+OK  washNear wash washSmall washOut 34 unique
+OK  freezeNear freezeIn ice thaw 34 unique
+OK  sip buzz crazy power nap 36 unique
+OK  warp loop help resign 33 unique
+OK  automatic repertoire 187
+OK  escalation
+OK  no early comment
+OK  10 seconds
+OK  no overlap
+OK  wait during STT
+OK  inactive pause
+OK  interaction resets timer
+OK  100 memory and related phrases
+OK  settings roundtrip
+OK  timed exit including app startup 5.9788747 s

@@ -1,0 +1,14 @@
+*.exe
+*.pdb
+*.user
+*.log
+.env*
+settings.json
+test.json
+PiCo-test-*/
+.vs/
+bin/
+obj/
+*.wav
+*.key
+*.pem
