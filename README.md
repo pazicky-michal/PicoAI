@@ -1,5 +1,7 @@
 # PicoAI 4.2 • Windows x64
 
+[Stiahnuť PicoAI 4.2 pre Windows](https://github.com/pazicky-michal/PicoAI/releases/download/v4.2/PicoAI.4.2.exe) · [Podrobnosti vydania](https://github.com/pazicky-michal/PicoAI/releases/tag/v4.2)
+
 Vo verzii 4.2 režim ABSOLÚTNY KOKOT reaguje nahnevane už na prvé kliknutie. Pri výbere režimu sa vulgarita, agresivita a intenzita nadávok nastavia na 100 %. Pri maximálnej intenzite sa pred zobrazením a čítaním kontroluje každá veta vrátane AI odpovedí. Vlastné hlášky zostávajú v pôvodnom znení. V drsnom režime má bežné kliknutie 50 viet a opakované klikanie 32. Pri kliknutí sa použije pripravená veta bez čakania na sieť. Tvoje uložené nastavenia z verzie 4.0 zostanú zachované.
 
 Na zostavenie zo zdrojov potrebuješ Git LFS. Po klonovaní repozitára spusti v PowerShelli v jeho koreňovom priečinku nasledujúce príkazy.
