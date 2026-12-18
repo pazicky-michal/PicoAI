@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
@@ -107,7 +107,7 @@ partial class Art : FrameworkElement
         }
 
         bool dead = pose == "dead", jealous = pose == "jealous", peak = pose == "peak", hand = help && s.finger || pose == "finger" || peak && s.finger, back = (hand && u > 1.8 && !peak) || (jealous && u > 2.65), dizzy = pose == "dizzy";
-        bool drag = pose == "shake" || pose == "panic" || pose == "fly" || pose == "loop" || pose == "impact" || pose == "drag" || pose == "fall", sleep = pose == "sleep", sit = pose == "sit", walk = rush > 1 || pose == "walk" || pose == "escape" || peak || back && jealous, board = pose == "mute" || (silent && pose == ""), cross = jealous || back || pose == "exit" || pose == "corner", angry = rush != 1 && !cube && !stare && heat > 60 || peak || hand || pose == "impact" || pose == "small" && u > 1 || cross || pose == "rage" || board || mood == "nasratý", big = pose == "big", laugh = rush == 1 || pose == "laugh", shock = rush >= 2 || pose == "escape" || pose == "small" && u < 1 || drag || pose == "back" || pose == "dodge", sad = pose == "small" || pose == "name" || pose == "bored";
+        bool drag = pose == "shake" || pose == "panic" || pose == "fly" || pose == "loop" || pose == "impact" || pose == "drag" || pose == "fall", sleep = pose == "sleep", sit = pose == "sit", walk = rush > 1 || pose == "walk" || pose == "escape" || peak || back && jealous, board = pose == "mute" || (silent && pose == ""), cross = jealous || back || pose == "exit" || pose == "corner", angry = rush != 1 && !cube && !stare && heat > 60 || peak || hand || pose == "impact" || pose == "small" && u > 1 || cross || pose == "rage" || board || mood == "nasratý", big = pose == "big", laugh = rush == 1 || pose == "laugh" && mood != "nasratý", shock = rush >= 2 || pose == "escape" || pose == "small" && u < 1 || drag || pose == "back" || pose == "dodge", sad = pose == "small" || pose == "name" || pose == "bored";
         string skin = green > .06 ? new[]
         {
             "#ABB393",

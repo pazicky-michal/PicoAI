@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Windows;
 using System.Windows.Controls;
@@ -500,7 +500,10 @@ partial class Buddy
             {
                 s.mode = x;
                 if (x == furious)
-                    s.swear = 100;
+                {
+                    s.swear = s.vulgar = s.aggression = 100;
+                    Tab(2);
+                }
                 prepared = false;
                 quick.Clear();
             });

@@ -34,6 +34,12 @@ OK  named situation
 OK  line persistence
 OK  automatic
 OK  mostly automatic mix
+OK  102 explicit click lines
+OK  multi sentence enforcement
+OK  word boundaries
+OK  two spoken sentences, two swear words
+OK  custom text left intact
+OK  Chill unchanged
 OK  recycle laugh
 OK  recycle rage
 OK  recycle finger
@@ -77,10 +83,11 @@ OK  3 rounds for all automatic and object decks
 OK  punctuation and case
 OK  Chill mode
 OK  WPF click after full exhaustion displays bubble
+OK  angry first click with profanity
 OK  voice started
 OK  death leaves SAPI running
 OK  SAPI finished
-OK  voice PCM Microsoft Filip - Slovak (Slovakia) 126848
+OK  voice PCM Microsoft Filip - Slovak (Slovakia) 106992
 OK  pause after voice
 OK  5 menu choices, label and close
 OK  3 wash controls
@@ -139,4 +146,4 @@ OK  inactive pause
 OK  interaction resets timer
 OK  100 memory and related phrases
 OK  settings roundtrip
-OK  timed exit including app startup 5.20 s
+OK  timed exit including app startup 5.2233191 s

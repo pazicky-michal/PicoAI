@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
@@ -120,7 +120,7 @@ partial class Buddy
             fresh = options;
         string choice = fresh[rng.Next(fresh.Length)];
         previousLine[key] = choice;
-        return ExpandLine(choice);
+        return customSource = ExpandLine(choice);
     }
 
     string Complaint()

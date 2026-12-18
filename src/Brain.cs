@@ -86,6 +86,11 @@ partial class Buddy
             }
             else if (coffees > 0)
                 voice.Rate = Math.Min(10, s.rate + coffees * 2);
+            else if (FierceClick)
+            {
+                voice.Rate = Math.Min(10, s.rate + (art.pose == "laugh" ? 2 : 3));
+                pitch = Math.Min(10, pitch + (art.pose == "laugh" ? 1 : 3));
+            }
             else if (Amok)
             {
                 voice.Rate = passes >= 20 ? -2 : Math.Min(8, 3 + s.rate);
@@ -245,6 +250,7 @@ partial class Buddy
             "phone"
         }.Contains(p) ? "ospalý" : p == "big" ? "namyslený" : "pobavený";
         Pose(p, p == "sit" ? 26 : p == "walk" ? 8 : p == "sleep" ? 45 : p == "phone" ? 16 : p == "exit" ? 6 : 4);
+        if (FierceClick) art.mood = "nasratý";
         string msg = Sample(p);
         if (!RawMode && p == "small" && rng.Next(3) == 0)
             msg = "Už len " + s.size + " pixelov? Daj mi aspoň stoličku!";
@@ -370,6 +376,9 @@ partial class Buddy
             return;
         if (string.IsNullOrWhiteSpace(msg) || !AllowSpeech(bye))
             return;
+        displayedSource = msg;
+        if (!ReferenceEquals(msg, customSource) && (Amok || (Extreme && (desired == 1 ? s.swear : s.vulgar) == 100)))
+            msg = FierceText(msg);
         line.Text = msg + (bye ? "\n×  Klikni na postavu pre koniec" : "");
         ((System.Windows.Controls.Border)bubble.Content).Background = Art.B(s.bubble);
         bubbleEnd = Now + (bye ? 5 : Clamp(msg.Length * .07, 4, 16));
@@ -574,4 +583,5 @@ partial class Buddy
         Status("Snímanie aj mikrofón vypnuté.");
     }
 }
+
 

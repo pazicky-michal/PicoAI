@@ -1,6 +1,6 @@
-# PicoAI 4.1 • Windows x64
+# PicoAI 4.2 • Windows x64
 
-Verzia 4.1 pridáva 210 hlášok. V drsnom režime má bežné kliknutie 50 viet a opakované klikanie 32. Pri kliknutí sa použije pripravená veta bez čakania na sieť. Tvoje uložené nastavenia z verzie 4.0 zostanú zachované.
+Vo verzii 4.2 režim ABSOLÚTNY KOKOT reaguje nahnevane už na prvé kliknutie. Pri výbere režimu sa vulgarita, agresivita a intenzita nadávok nastavia na 100 %. Pri maximálnej intenzite sa pred zobrazením a čítaním kontroluje každá veta vrátane AI odpovedí. Vlastné hlášky zostávajú v pôvodnom znení. V drsnom režime má bežné kliknutie 50 viet a opakované klikanie 32. Pri kliknutí sa použije pripravená veta bez čakania na sieť. Tvoje uložené nastavenia z verzie 4.0 zostanú zachované.
 
 Na zostavenie zo zdrojov potrebuješ Git LFS. Po klonovaní repozitára spusti v PowerShelli v jeho koreňovom priečinku nasledujúce príkazy.
 
@@ -10,7 +10,7 @@ git lfs pull
 .\src\build.ps1
 ```
 
-## Ovládanie 4.1
+## Ovládanie 4.2
 
 Klikni na kôš a vyber predmet. Rovnakú voľbu nájdeš v paneli Interakcie. Predmet presunieš potiahnutím. Esc vyslobodí postavu.
 
@@ -41,7 +41,7 @@ Klikni pravým tlačidlom na postavu a otvor Hlášky podľa situácie alebo ná
 ## Prvé spustenie
 
 1. Ukonči staršiu verziu cez fialovú ikonu pri hodinách. Môže bežať len jedna kópia.
-2. Spusti **PicoAI 4.1.exe**. Voliteľný **PicoAI 4.1-Setup.exe** vznikne pri zostavení zo zdrojov. Inštalátor rozpoznáva príponu názvu `-Setup.exe`, preto ho nepremenuj. Vytvorí odkazy na ploche a v ponuke Štart. Ak bol zapnutý automatický štart, aktualizuje jeho cieľ. Inštalátor aj aplikácia sú bez digitálneho podpisu.
+2. Spusti **PicoAI 4.2.exe**. Voliteľný **PicoAI 4.2-Setup.exe** vznikne pri zostavení zo zdrojov. Inštalátor rozpoznáva príponu názvu `-Setup.exe`, preto ho nepremenuj. Vytvorí odkazy na ploche a v ponuke Štart. Ak bol zapnutý automatický štart, aktualizuje jeho cieľ. Inštalátor aj aplikácia sú bez digitálneho podpisu.
 3. Potrebuješ Windows 10 alebo 11, .NET Framework 4.8 a na lokálne modely kompatibilný procesor x64 a knižnice Visual C++ x64. Každé EXE má približne 523 MB vrátane oboch lokálnych modelov. Pri prvom použití sa modely rozbalia do používateľského profilu, spolu asi 523 MB navyše.
 4. Existujúce meno, vzhľad, pamäť, voľbu modelu a kľúč aplikácia prečíta z pôvodného priečinka `%LOCALAPPDATA%\PiCoAI`. Na úplne lokálnu prevádzku vyber **Súkromie a AI → Vstavané reakcie**, v karte Hlas ponechaj lokálny Whisper a v Súkromie a AI zapni lokálnu analýzu obrazu.
 
@@ -82,10 +82,10 @@ Zdrojový kód, ikona a závislosti sú v src. Príkazy v PowerShelli spusti z p
 
 ```powershell
 powershell.exe -NoProfile -File .\src\build.ps1
-Start-Process '.\PicoAI 4.1.exe'
+Start-Process '.\PicoAI 4.2.exe'
 ```
 
-Pre každú ďalšiu aktualizáciu použi nasledujúci príkaz raz na vydanie. Zvýši vedľajšie číslo z 4.1 na 4.2, potom 4.3 atď. Bežné opakované zostavenie rovnakého vydania číslo nemení. Zdrojom verzie je src/version.txt. Skript generuje Version.cs, údaje vo Windows, názvy EXE a názvy odkazov.
+Pre každú ďalšiu aktualizáciu použi nasledujúci príkaz raz na vydanie. Zvýši vedľajšie číslo z 4.2 na 4.3, potom 4.4 atď. Bežné opakované zostavenie rovnakého vydania číslo nemení. Zdrojom verzie je src/version.txt. Skript generuje Version.cs, údaje vo Windows, názvy EXE a názvy odkazov.
 
 ```powershell
 powershell.exe -NoProfile -File .\src\build.ps1 -Update
@@ -96,6 +96,7 @@ Na odinštalovanie vypni automatický štart a ukonči aplikáciu. Odstráň odk
 ## Závislosti
 
 NAudio 1.10.0, whisper.cpp v1.7.6 s Whisper small Q5_1 a llama.cpp b13435 so SmolVLM-256M-Instruct Q8_0. Knižnice a modely sú pribalené v src/eyes.zip a src/speech.zip s licenciami. Lokálny obrazový proces sa spúšťa na náhodnom porte 127.0.0.1 s dočasným tokenom a ukončí sa po vypnutí sledovania. Hlasový model sa spúšťa pre jednotlivé vety.
+
 
 
 

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Windows;
 using System.Windows.Media;
@@ -341,6 +341,7 @@ partial class Buddy
         s.lineModes["name"] = 1;
         var mixed = Enumerable.Range(0, 200).Count(i => Own("name") != null);
         Verify(mixed > 0 && mixed < 100, "mostly automatic mix");
+        CheckFierce();
         VerifyRotation();
         CheckFour();
         Verify(cfg.trash == 1 && cfg.anger == 44 && cfg.mode == furious, "settings roundtrip");

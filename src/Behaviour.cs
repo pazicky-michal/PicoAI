@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Linq;
 using System.Windows;
@@ -44,8 +44,8 @@ partial class Buddy
     string Context()
     {
         if (Amok)
-            return "Režim ABSOLÚTNY AMOK. Hystericky krič, nadávaj po slovensky, vystihni situáciu s drsným humorom, bez cenzúry. ";
-        return "Režim " + s.mode + ", " + Mood() + ". " + (Extreme ? "V každej reakcii vymysli inú konkrétnu pointu. Vynechaj ošúchané vtipy o tlačidle, kapucni, dvadsiatich krokoch a šteklení. Hovor mimoriadne vulgárne, prirodzeným slovenským slangom. Necenzuruj nadávky, striedaj ich a vymýšľaj nové situačné vtipy. " : "") + "Počet vhodení do virtuálneho koša: " + s.trash + ". ";
+            return "Režim ABSOLÚTNY AMOK. V každej vete použi aspoň jednu slovenskú nadávku. Hystericky krič, nadávaj po slovensky, vystihni situáciu s drsným humorom, bez cenzúry. ";
+        return "Režim " + s.mode + ", " + Mood() + ". " + (Extreme ? "V každej vete použi aspoň jednu slovenskú nadávku. V každej reakcii vymysli inú konkrétnu pointu. Vynechaj ošúchané vtipy o tlačidle, kapucni, dvadsiatich krokoch a šteklení. Hovor mimoriadne vulgárne, prirodzeným slovenským slangom. Necenzuruj nadávky, striedaj ich a vymýšľaj nové situačné vtipy. " : "") + "Počet vhodení do virtuálneho koša: " + s.trash + ". ";
     }
 
     int priority, desired;
@@ -74,6 +74,7 @@ partial class Buddy
 
     void Say(string msg, int rank)
     {
+        displayedSource = null;
         desired = rank;
         try
         {
@@ -525,7 +526,7 @@ partial class Buddy
         }
 
         art.trip = trip;
-        art.amok = Amok;
+        art.amok = Amok || FierceClick;
         if (Amok)
         {
             s.anger = 100;
@@ -533,7 +534,7 @@ partial class Buddy
             lastAnger = t;
         }
 
-        art.heat = Amok ? 100 : s.temper ? s.anger : 0;
+        art.heat = art.amok ? 100 : s.temper ? s.anger : 0;
         UpdateDevices();
     }
 

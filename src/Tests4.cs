@@ -34,6 +34,7 @@ partial class Buddy
             s.volume = 85;
             verifyVoice = true;
             s.mode = furious;
+            s.vulgar = 100;
             s.spokenOrder["laugh"] = Enumerable.Range(0, repertoire["laugh"].Length).ToList();
             lockTo = voiceEnd = 0;
             taps = interruptions = 0;
@@ -45,6 +46,7 @@ partial class Buddy
             pet.RaiseEvent(new System.Windows.Input.MouseButtonEventArgs(mouse, 1, System.Windows.Input.MouseButton.Left)
                 { RoutedEvent = UIElement.MouseLeftButtonUpEvent });
             Verify(art.pose == "laugh" && line.Text != priorText && bubble.IsVisible, "WPF click after full exhaustion displays bubble");
+            Verify(FierceClick && art.mood == "nasratý" && StrongWord.IsMatch(line.Text), "angry first click with profanity");
             Verify(voiceEnd > Now, "voice started");
             StartDeath();
             DeathTick(Now);
@@ -245,3 +247,4 @@ partial class Buddy
         Snap(panel, "options.png");
     }
 }
+

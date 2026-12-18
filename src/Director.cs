@@ -218,7 +218,7 @@ partial class Buddy
         if (text.Length == 0)
             return;
         Say(text, rank);
-        if (line.Text == text && custom == null)
+        if (ReferenceEquals(displayedSource, text) && custom == null)
             TrackJoke(text);
     }
 
@@ -353,7 +353,7 @@ partial class Buddy
         if (text.Length == 0)
             return;
         Say(text, 1);
-        if (line.Text == text && !custom)
+        if (ReferenceEquals(displayedSource, text) && !custom)
             TrackJoke(text);
     }
 
@@ -376,3 +376,4 @@ partial class Buddy
         Note("Po 5 sekundách bez vstupu sa čas pozastaví. Obsah klávesov sa nečíta. Pri zapnutej AI sa môžu pripravovať ďalšie hlášky cez zvolený model.");
     }
 }
+
