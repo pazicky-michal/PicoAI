@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -185,28 +185,28 @@ partial class Buddy
         }
     }
 
+    string TakeGenerated(string key, bool raw)
+    {
+        if (test || !AI) return null;
+        List<string> more;
+        if (generated.TryGetValue(key, out more))
+        {
+            while (more.Count > 0)
+            {
+                var value = more[0];
+                more.RemoveAt(0);
+                if ((raw || !HasSwear(value)) && Fresh(value)) return value;
+            }
+        }
+        Refill(key);
+        return null;
+    }
+
     string Choose4(string key, bool automatic = false)
     {
         bool raw = automatic ? s.swear > 0 : Amok || RawMode;
         bool strong = automatic ? raw && rng.Next(100) < s.swear : raw;
-        var deck = library[key];
-        List<string> more;
-        generated.TryGetValue(key, out more);
-        bool allowAI = AI && more != null && more.Count > 0;
-        if (!test && !allowAI)
-            Refill(key);
-        var all = allowAI ? more.Concat(deck) : deck.AsEnumerable();
-        var pool = all.Where(x => !s.knownJokes.Contains(Canonical(x)) && (raw || !HasSwear(x))).OrderBy(x => rng.Next()).OrderByDescending(x => HasSwear(x) == strong).ToArray();
-        foreach (var choice in pool)
-        {
-            if (!Fresh(choice))
-                continue;
-            if (allowAI)
-                more.Remove(choice);
-            return choice;
-        }
-
-        return "";
+        return TakeGenerated(key, raw) ?? RotateLine("v4:" + key, library[key], !raw, strong);
     }
 
     void EventTalk(string key, int rank)

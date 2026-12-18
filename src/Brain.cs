@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Text;
 using System.Linq;
@@ -258,7 +258,8 @@ partial class Buddy
         string mine = Own(p);
         if (mine != null)
         {
-            Show(mine, p == "exit" && quitting);
+            if (p == "laugh" || p == "rage") Say(mine, 6);
+            else Show(mine, p == "exit" && quitting);
             return;
         }
 
@@ -273,6 +274,11 @@ partial class Buddy
         msg = NextLine(p, msg);
         if (msg.Length == 0)
             return;
+        if (p == "laugh" || p == "rage")
+        {
+            Say(msg, 6);
+            return;
+        }
         if (AI && Now >= blockedTo && !pending && p != "exit" && p != "drag" && p != "fall" && p != "mute" && p != "dodge" && Now >= nextAi)
         {
             nextAi = Now + 4;
@@ -568,3 +574,4 @@ partial class Buddy
         Status("Snímanie aj mikrofón vypnuté.");
     }
 }
+

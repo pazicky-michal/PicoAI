@@ -34,50 +34,53 @@ OK  named situation
 OK  line persistence
 OK  automatic
 OK  mostly automatic mix
-OK  exhausted laugh
-OK  exhausted rage
-OK  exhausted finger
-OK  exhausted peak
-OK  exhausted drag
-OK  exhausted carry
-OK  exhausted land
-OK  exhausted corner
-OK  exhausted shake
-OK  exhausted dizzy
-OK  exhausted fly
-OK  exhausted impact
-OK  exhausted rise
-OK  exhausted escape
-OK  exhausted dodge
-OK  exhausted panic
-OK  exhausted dropIn
-OK  exhausted bin
-OK  exhausted banana
-OK  exhausted small
-OK  exhausted big
-OK  exhausted walk
-OK  exhausted phone
-OK  exhausted bored
-OK  exhausted sleep
-OK  exhausted sit
-OK  exhausted fall
-OK  exhausted palm
-OK  exhausted hello
-OK  exhausted back
-OK  exhausted exit
-OK  exhausted name
-OK  exhausted style
-OK  exhausted mute
-OK  exhausted jealous
-OK  exhausted return
-OK  unique lines 286 in 36 situations, including reload
-OK  35 clicks, no duplicates
+OK  recycle laugh
+OK  recycle rage
+OK  recycle finger
+OK  recycle peak
+OK  recycle drag
+OK  recycle carry
+OK  recycle land
+OK  recycle corner
+OK  recycle shake
+OK  recycle dizzy
+OK  recycle fly
+OK  recycle impact
+OK  recycle rise
+OK  recycle escape
+OK  recycle dodge
+OK  recycle panic
+OK  recycle dropIn
+OK  recycle bin
+OK  recycle banana
+OK  recycle small
+OK  recycle big
+OK  recycle walk
+OK  recycle phone
+OK  recycle bored
+OK  recycle sleep
+OK  recycle sit
+OK  recycle fall
+OK  recycle palm
+OK  recycle hello
+OK  recycle back
+OK  recycle exit
+OK  recycle name
+OK  recycle style
+OK  recycle mute
+OK  recycle jealous
+OK  recycle return
+OK  unique lines 496 in 36 situations, including reload
+OK  130 offline clicks after exhausted 4.0, restart, no repeat within 10
+OK  30 rapid rage and finger reactions
+OK  3 rounds for all automatic and object decks
 OK  punctuation and case
 OK  Chill mode
+OK  WPF click after full exhaustion displays bubble
 OK  voice started
 OK  death leaves SAPI running
 OK  SAPI finished
-OK  voice PCM Microsoft Filip - Slovak (Slovakia) 142008
+OK  voice PCM Microsoft Filip - Slovak (Slovakia) 126848
 OK  pause after voice
 OK  5 menu choices, label and close
 OK  3 wash controls
@@ -136,4 +139,4 @@ OK  inactive pause
 OK  interaction resets timer
 OK  100 memory and related phrases
 OK  settings roundtrip
-OK  timed exit including app startup 5.9788747 s
+OK  timed exit including app startup 5.20 s

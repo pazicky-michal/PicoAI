@@ -1,6 +1,6 @@
-# PicoAI 4.0 • Windows x64
+# PicoAI 4.1 • Windows x64
 
-[Stiahnuť aplikáciu pre Windows x64](https://github.com/pazicky-michal/PicoAI/releases/tag/v4.0)
+Verzia 4.1 pridáva 210 hlášok. V drsnom režime má bežné kliknutie 50 viet a opakované klikanie 32. Pri kliknutí sa použije pripravená veta bez čakania na sieť. Tvoje uložené nastavenia z verzie 4.0 zostanú zachované.
 
 Na zostavenie zo zdrojov potrebuješ Git LFS. Po klonovaní repozitára spusti v PowerShelli v jeho koreňovom priečinku nasledujúce príkazy.
 
@@ -10,7 +10,7 @@ git lfs pull
 .\src\build.ps1
 ```
 
-## Ovládanie 4.0
+## Ovládanie 4.1
 
 Klikni na kôš a vyber predmet. Rovnakú voľbu nájdeš v paneli Interakcie. Predmet presunieš potiahnutím. Esc vyslobodí postavu.
 
@@ -21,7 +21,7 @@ Klikni na kôš a vyber predmet. Rovnakú voľbu nájdeš v paneli Interakcie. P
 
 V Interakciách nastavíš AMOK, automatické komentovanie, kontext, vulgaritu aj interval 5 až 120 sekúnd. Predvolený interval je 10 sekúnd aktivity. Po piatich sekundách bez vstupu sa počítanie pozastaví. Pri rozprávaní alebo inej dôležitej reakcii sa komentár preskočí. Písanie sa iba odhaduje zo vstupu pri nehybnom kurzore. Aplikácia nečíta písané znaky. Kontext aplikácií a obrazu vyžaduje samostatne povolené sledovanie.
 
-Lokálne je pripravených 187 automatických komentárov, 137 hlášok k štyrom novým predmetom a 286 starších reakcií drsného režimu. Pri vyčerpaní možností môže zostať iba animácia. Podobnosť sa odhaduje podľa začiatkov, spoločných slov a vybraných synoným. Pamäť uchováva posledných 100 nových komentárov a reakcií, až 3 000 normalizovaných textov a poradie starších reakcií. Vymazanie pamäte ich odstráni.
+Lokálne je pripravených 187 automatických komentárov, 137 hlášok k štyrom novým predmetom a 496 reakcií drsného režimu. Po vyčerpaní zásoby sa vety danej situácie znova premiešajú. Ak je v nej aspoň 11 dostupných viet, výber preskočí posledných 10. Kratšie zoznamy využijú všetky možnosti pred opakovaním. Podobnosť sa odhaduje podľa začiatkov, spoločných slov a vybraných synoným. Pamäť uchováva posledných 100 nových komentárov a reakcií, až 3 000 normalizovaných textov a poradie starších reakcií. Vymazanie pamäte ich odstráni.
 
 Ak si zapol AI, aplikácia môže žiadať ďalšie vety od zvoleného modelu. Posiela aj ukážky a až osem nedávnych hlášok. Pri OpenAI môžu vzniknúť poplatky. Doplnenie hlášok sa spúšťa najviac raz za 45 sekúnd, samostatné požiadavky chatu, reakcií a obrazu majú vlastné intervaly.
 
@@ -41,7 +41,7 @@ Klikni pravým tlačidlom na postavu a otvor Hlášky podľa situácie alebo ná
 ## Prvé spustenie
 
 1. Ukonči staršiu verziu cez fialovú ikonu pri hodinách. Môže bežať len jedna kópia.
-2. Spusti **PicoAI 4.0.exe**. Voliteľný **PicoAI 4.0-Setup.exe** vznikne pri zostavení zo zdrojov. Inštalátor rozpoznáva príponu názvu `-Setup.exe`, preto ho nepremenuj. Vytvorí odkazy na ploche a v ponuke Štart. Ak bol zapnutý automatický štart, aktualizuje jeho cieľ. Inštalátor aj aplikácia sú bez digitálneho podpisu.
+2. Spusti **PicoAI 4.1.exe**. Voliteľný **PicoAI 4.1-Setup.exe** vznikne pri zostavení zo zdrojov. Inštalátor rozpoznáva príponu názvu `-Setup.exe`, preto ho nepremenuj. Vytvorí odkazy na ploche a v ponuke Štart. Ak bol zapnutý automatický štart, aktualizuje jeho cieľ. Inštalátor aj aplikácia sú bez digitálneho podpisu.
 3. Potrebuješ Windows 10 alebo 11, .NET Framework 4.8 a na lokálne modely kompatibilný procesor x64 a knižnice Visual C++ x64. Každé EXE má približne 523 MB vrátane oboch lokálnych modelov. Pri prvom použití sa modely rozbalia do používateľského profilu, spolu asi 523 MB navyše.
 4. Existujúce meno, vzhľad, pamäť, voľbu modelu a kľúč aplikácia prečíta z pôvodného priečinka `%LOCALAPPDATA%\PiCoAI`. Na úplne lokálnu prevádzku vyber **Súkromie a AI → Vstavané reakcie**, v karte Hlas ponechaj lokálny Whisper a v Súkromie a AI zapni lokálnu analýzu obrazu.
 
@@ -82,10 +82,10 @@ Zdrojový kód, ikona a závislosti sú v src. Príkazy v PowerShelli spusti z p
 
 ```powershell
 powershell.exe -NoProfile -File .\src\build.ps1
-Start-Process '.\PicoAI 4.0.exe'
+Start-Process '.\PicoAI 4.1.exe'
 ```
 
-Pre každú ďalšiu aktualizáciu použi nasledujúci príkaz raz na vydanie. Zvýši vedľajšie číslo z 4.0 na 4.1, potom 4.2 atď. Bežné opakované zostavenie rovnakého vydania číslo nemení. Zdrojom verzie je src/version.txt. Skript generuje Version.cs, údaje vo Windows, názvy EXE a názvy odkazov.
+Pre každú ďalšiu aktualizáciu použi nasledujúci príkaz raz na vydanie. Zvýši vedľajšie číslo z 4.1 na 4.2, potom 4.3 atď. Bežné opakované zostavenie rovnakého vydania číslo nemení. Zdrojom verzie je src/version.txt. Skript generuje Version.cs, údaje vo Windows, názvy EXE a názvy odkazov.
 
 ```powershell
 powershell.exe -NoProfile -File .\src\build.ps1 -Update
@@ -96,6 +96,7 @@ Na odinštalovanie vypni automatický štart a ukonči aplikáciu. Odstráň odk
 ## Závislosti
 
 NAudio 1.10.0, whisper.cpp v1.7.6 s Whisper small Q5_1 a llama.cpp b13435 so SmolVLM-256M-Instruct Q8_0. Knižnice a modely sú pribalené v src/eyes.zip a src/speech.zip s licenciami. Lokálny obrazový proces sa spúšťa na náhodnom porte 127.0.0.1 s dočasným tokenom a ukončí sa po vypnutí sledovania. Hlasový model sa spúšťa pre jednotlivé vety.
+
 
 
 

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.IO;
 using System.Linq;
 using System.Windows;
@@ -33,7 +33,18 @@ partial class Buddy
             s.muted = false;
             s.volume = 85;
             verifyVoice = true;
-            Speak("Aj keď už ležím na zemi, túto vetu ešte pekne dokončím.");
+            s.mode = furious;
+            s.spokenOrder["laugh"] = Enumerable.Range(0, repertoire["laugh"].Length).ToList();
+            lockTo = voiceEnd = 0;
+            taps = interruptions = 0;
+            Pose("", 0);
+            var priorText = line.Text;
+            var mouse = System.Windows.Input.Mouse.PrimaryDevice;
+            pet.RaiseEvent(new System.Windows.Input.MouseButtonEventArgs(mouse, 0, System.Windows.Input.MouseButton.Left)
+                { RoutedEvent = UIElement.MouseLeftButtonDownEvent });
+            pet.RaiseEvent(new System.Windows.Input.MouseButtonEventArgs(mouse, 1, System.Windows.Input.MouseButton.Left)
+                { RoutedEvent = UIElement.MouseLeftButtonUpEvent });
+            Verify(art.pose == "laugh" && line.Text != priorText && bubble.IsVisible, "WPF click after full exhaustion displays bubble");
             Verify(voiceEnd > Now, "voice started");
             StartDeath();
             DeathTick(Now);

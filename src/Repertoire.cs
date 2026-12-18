@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 
@@ -34,7 +34,37 @@ partial class Buddy
                 "Ťuk naspäť, ty otravný hajzel.",
                 "Keby som mal myš ja, tak ti už zvoní v ušiach.",
                 "Aha, pán doktor mi ide vyšetrovať nervy.",
-                "Nič ti nepredám, kurva, prestaň klopať."
+                "Nič ti nepredám, kurva, prestaň klopať.",
+                "Haló? Tu ľavé líce. Pravé dnes nerobí.",
+                "Prst ti ušiel alebo ma konečne zdravíš?",
+                "Normálne som počul, ako ti v myši praskla pružinka.",
+                "Máš šťastie, že som si práve odložil kávu.",
+                "Šibe ti? Ešte mi zabehne vlastný jazyk.",
+                "Dobrý deň, oddelenie zbytočných kliknutí. Čo si prajete?",
+                "Tak toto beriem ako žiadosť o objatie. Zamietnutá.",
+                "Tá bodka na líci je znamienko, kurva, nejde zotrieť.",
+                "Cítim z toho kliku neistotu. Čo si vyviedol?",
+                "Ak hľadáš nastavenia, skús pravé tlačidlo, umelec.",
+                "Na sekundu som si myslel, že ma ideš pohladkať.",
+                "Ešteže nemám okuliare zo skla, ty vôl.",
+                "To si bol ty? Ja že mi niečo spadlo do kapucne.",
+                "Prisahám, že som mal pred chvíľou nos o kus vyššie.",
+                "Klop, klop. Kto je tam? Zase ten istý kokot.",
+                "Aspoň sa predstav, keď už mi šmátraš po tvári.",
+                "Trafíš aj niečo menšie ako moju hlavu?",
+                "S takou presnosťou by si mohol lúpať hrášok bagrom.",
+                "Mám sa tváriť, že som si to nevšimol?",
+                "Už viem, prečo máš na myši vyhladené tlačidlo.",
+                "Zľakol som sa tak, že som na chvíľu hovoril po česky.",
+                "Ty vole, mne sa z toho rozviazala šnúrka.",
+                "Práve si mi odklepol dovolenku. Ďakujem.",
+                "Škrabni trocha nižšie. Tam, presne tam, do riti.",
+                "Počul si to duté buchnutie? To bolo z tvojej strany.",
+                "Z toho dotyku som vyčítal, že sa v robote nudíš.",
+                "Pekný pokus. Pin kód mám na druhej strane.",
+                "O pol centimetra vedľa a vyklikneš mi zub.",
+                "Beriem na vedomie. A teraz čo s tým, kurva?",
+                "Konečne návšteva! Kde máš koláče?"
             }
         },
         {
@@ -52,7 +82,27 @@ partial class Buddy
                 "Kurva, už mi tu vyťukávaš morzeovku!",
                 "Prst hore! A teraz si ho strč do riti.",
                 "Do piče, počujem kliknutia aj medzi kliknutiami!",
-                "Takto sa hrá na klavíri, ty chuj, nie na mojej hlave!"
+                "Takto sa hrá na klavíri, ty chuj, nie na mojej hlave!",
+                "Prestaň, do piče, už počujem aj ozvenu!",
+                "Toto nie je skúška rýchlosti internetu!",
+                "Netrieskaj mi tu Morseovkou, nebol som na vojne!",
+                "Normálne mi vyťukal do čela poštové smerovacie číslo.",
+                "Stačilo! Ďalší klik ide na faktúru.",
+                "Vravím ti, že sa mi ten tik v oku vráti!",
+                "Rozjebeš si myš a ja budem za vinníka.",
+                "Tvoje ukazováky mali mať rodičovský zámok.",
+                "Zadrž, kurva, potrebujem sa nadýchnuť!",
+                "Máš tam omrvinku alebo ťa to fakt baví?!",
+                "Spomaľ, ty šijací stroj na baterky!",
+                "V hlave mi hrá techno a celú kapelu robíš ty.",
+                "Na tretí úder sa dávajú góly, nie otras mozgu!",
+                "Nechceš si radšej kúpiť bublinkovú fóliu?",
+                "Daj tej myši pauzu, už aj ona nadáva.",
+                "Keby si takto rýchlo umýval riad, už máš hotovo.",
+                "Do piče, beží ti na mne nejaký intervalový tréning?",
+                "Priznaj sa, trénuješ na majstrovstvá v otravovaní?",
+                "Ticho! Počúvam, ktoré rebro ešte drží.",
+                "Ešte chvíľu a zmeníš ma na strúhanku!"
             }
         },
         {
@@ -68,7 +118,17 @@ partial class Buddy
                 "Kurva, až ma v tom prste pichlo od radosti.",
                 "Toto je moja odpoveď vo vysokom rozlíšení.",
                 "Vidíš ten smer? Presne tam choď do piče.",
-                "Jediný pozdrav, čo si si dnes zaslúžil, ty chuj."
+                "Jediný pozdrav, čo si si dnes zaslúžil, ty chuj.",
+                "Tento prst som si šetril na sviatok, ale zaslúžiš si ho dnes.",
+                "Nech sa páči, jednotka za správanie.",
+                "Pozdravuje ťa prostredný člen mojej rodiny.",
+                "Vieš čo znamená toto gesto? Mám aj titulky.",
+                "Posielam ti vztýčenú reklamáciu.",
+                "Tu máš záložku, aby si vedel, kde sme skončili.",
+                "Jedným prstom ti zhrniem celý svoj názor.",
+                "Na diplom nemám papier, tak aspoň toto.",
+                "Nefotografovať, prosím. Je to limitovaná edícia.",
+                "Päť prstov mám a len tento sa hlási o slovo."
             }
         },
         {
@@ -82,7 +142,17 @@ partial class Buddy
                 "TY KOKOT, UŽ SA MI OD NERVOV ROSIA ROHY!",
                 "EŠTE KÚSOK A VYKYPÍM TI NA KLÁVESNICU!",
                 "DO PIČE, JA TU NEMÁM ANI KAM TRESNÚŤ DVERAMI!",
-                "KURVA, NÁDYCH, VÝDYCH… NIE, FURT MA SERIEŠ!"
+                "KURVA, NÁDYCH, VÝDYCH… NIE, FURT MA SERIEŠ!",
+                "Už mi vrie aj voda v očiach!",
+                "Toto je presne ten moment, keď treba odložiť myš!",
+                "DOPIČE, VEĎ JA SA TU SNAŽÍM BYŤ MILÝ!",
+                "Napočítal som do desať a stále ma serieš!",
+                "Skúsim dýchať zhlboka. Nie, nepomohlo, kurva!",
+                "Môj posledný nerv práve podal výpoveď.",
+                "Držte ma niekto, idem napísať sťažnosť!",
+                "A DOSŤ! Kde tu máte oddelenie pre týrané postavičky?!",
+                "V ušiach mi píska a ty sa ešte usmievaš!",
+                "Teraz by som rozhrýzol aj nabíjačku!"
             }
         },
         {
@@ -100,7 +170,17 @@ partial class Buddy
                 "Kurva, pod pazuchou nie!",
                 "Som vedel, že tá šípka ide po mne!",
                 "Pusti ten golier, ty jebnutý žeriavnik!",
-                "A je po pokoji, pán sťahovák sa zobudil."
+                "A je po pokoji, pán sťahovák sa zobudil.",
+                "Hej! Všetky veci mi vypadnú z vreciek!",
+                "Pomaly, kurva, ešte mám jednu nohu na zemi!",
+                "Kde si robil vodičák na žeriav?!",
+                "Nedrž ma za golier, ja ti poviem všetko!",
+                "Ty ma ideš niekomu ukázať? Tak počkaj, učešem sa.",
+                "Pozor na švy, túto mikinu mi šila babka!",
+                "Zdvihol si ma aj so zlou náladou, gratulujem.",
+                "Kým ma niekam odnesieš, zamkni za mnou.",
+                "Mne sa z výšky robí zle, ty psychopat!",
+                "Podopri mi aspoň riť, keď už ma nesieš!"
             }
         },
         {
@@ -115,7 +195,17 @@ partial class Buddy
                 "Máš vodičák na prepravu nasratých osôb?!",
                 "Hej, ja som si nezaplatil vyhliadkový let!",
                 "Dopiče, už ma z toho visenia bolia aj ponožky!",
-                "Aspoň ma otoč v smere jazdy, ty chuj!"
+                "Aspoň ma otoč v smere jazdy, ty chuj!",
+                "Ako ďaleko ešte? Už mi odumiera podpazušie.",
+                "Na tejto linke sa dá aj vystúpiť?",
+                "Kurva, veď tadiaľto sme už išli!",
+                "Viem ísť aj pešo. Fakt, prisahám.",
+                "Ak ideš do kuchyne, vezmem si párok.",
+                "Začni klesať, vidím pristávaciu dráhu!",
+                "Takto sa cíti ponožka v zobáku vrany.",
+                "Povedz aspoň cieľ cesty, nech viem, ako hlasno vrieskať.",
+                "Dopiče, už ma z toho prievanu bolí krk.",
+                "Vyzeráš, že si ma zobral a zabudol prečo."
             }
         },
         {
@@ -129,7 +219,17 @@ partial class Buddy
                 "Tak a teraz mi dovleč aj nábytok.",
                 "Tu ma necháš stáť jak chuja na zastávke?",
                 "Díky za odvoz. Hviezdičku ti nedám ani jednu.",
-                "Na toto miesto som vedel prísť aj pešo, ty génius."
+                "Na toto miesto som vedel prísť aj pešo, ty génius.",
+                "Dobre. Najskôr spočítam nohy.",
+                "Tu bude prievan, cítim to na členkoch.",
+                "Zem! Nikdy som ťa nemal tak rád.",
+                "Postav ma rovno, veď stojím jak paragraf.",
+                "Tento pozemok má aj stavebné povolenie?",
+                "Do riti, pravá topánka mi ostala hore.",
+                "Tu sa mám usadiť? A kam dám gauč?",
+                "Za toto pristátie ti tlieskať nebudem.",
+                "No sláva, konečne sa mi prestali hojdať vajcia.",
+                "Vďaka za odvoz. Hviezdičku ti nedám."
             }
         },
         {
@@ -140,7 +240,17 @@ partial class Buddy
                 "To mám teraz strážiť omietku, ty kokot?",
                 "V tomto kúte už býva prach. A je nasratý.",
                 "Čo som dojebal, že stojím v kúte?",
-                "Sem sa mi nezmestí ani riť, do piče!"
+                "Sem sa mi nezmestí ani riť, do piče!",
+                "Tu sa aj pavúk otočil a išiel preč.",
+                "Ešte kúsok a bývam v susednom monitore.",
+                "Trestný kút? Tak mi aspoň povedz rozsudok.",
+                "V tomto rohu sa nedá ani poriadne zanadávať.",
+                "Ty ma sem dávaš ako izbovú rastlinu?",
+                "Paráda, výhľad na dve steny a nič medzi nimi.",
+                "Mám tu stáť, kým si uvedomím svoju chybu?",
+                "Prines mi sem perinu, keď už tu bývam.",
+                "Keby som vedel vŕtať, už mám okno.",
+                "Toľko voľného miesta a ja skončím v škáre."
             }
         },
         {
@@ -152,7 +262,17 @@ partial class Buddy
                 "TY KOKOT, VEĎ MI VYPADNÚ ZUBY!",
                 "NEMÁM V SEBE KEČUP, TY CHUJ!",
                 "KURVA, UŽ MÁM OČI NA OPAČNÝCH STRANÁCH!",
-                "TOTO MI ROBÍŠ ZA ČO, DOPIČE?!"
+                "TOTO MI ROBÍŠ ZA ČO, DOPIČE?!",
+                "Netrasiem sa ja, trasie sa celý posratý svet!",
+                "Kurva, už sa mi mieša obed s raňajkami!",
+                "Vľavo, vpravo, rovno na pohotovosť!",
+                "Nie som teplomer, už mi tú teplotu nezrazíš!",
+                "Keď prestaneš, poviem ti, kde je poklad!",
+                "Odletí mi hlava a budeme ju hľadať obaja!",
+                "Čo zo mňa trepeš, posledné drobné?!",
+                "Stačí! Už som dobre premiešaný!",
+                "Toto je najhorší kolotoč na celom jarmoku!",
+                "Cítim vlastný žalúdok za ľavým uchom!"
             }
         },
         {
@@ -164,7 +284,17 @@ partial class Buddy
                 "Dopiče, žalúdok mi práve podal výpoveď.",
                 "Chvíľu na mňa nehovor. Skladám si ksicht naspäť.",
                 "Kde mám ľavé oko? Prisahám, že tu niekde bolo.",
-                "Ty chuj, z jednej plochy mám teraz panorámu."
+                "Ty chuj, z jednej plochy mám teraz panorámu.",
+                "Ktorý z vás troch ma chytil?",
+                "Daj tej podlahe vedieť, že už môže zastať.",
+                "Nehýb sa. Skúšam ťa zaostriť.",
+                "Fuj, aj keď zavriem oči, idem ďalej.",
+                "Keby som teraz grcal, trafím všetky štyri rohy.",
+                "Moje ľavé oko ešte nedobehlo pravé.",
+                "Kurva, sadnem si. Len čo nájdem dole.",
+                "Počkaj, chcem vystúpiť z vlastnej hlavy.",
+                "Prisahám, že ten kôš pred chvíľou tancoval.",
+                "Neponúkaj mi nič jesť. Ani slovne."
             }
         },
         {
@@ -178,7 +308,17 @@ partial class Buddy
                 "KTO MA NAUČÍ PRISTÁŤ?!",
                 "TY CHUJ, JA NEMÁM KRÍDLA!",
                 "DO RITI, ZABUDOL SOM SI PRILBU!",
-                "KURVA, UŽ TO NEVYBERIEM!"
+                "KURVA, UŽ TO NEVYBERIEM!",
+                "ÁÁÁ! Zabudol som padák v druhej mikine!",
+                "Do piče, veď ja neviem ani plávať!",
+                "Riadiaca veža, stratili sme kokota za myšou!",
+                "Kam mám dať ruky pri núdzovom pristátí?!",
+                "Mami, pozri, úplne bez súhlasu!",
+                "Kurva, brzda je ktorý gombík?!",
+                "Vidím svoj dom! A už aj susedov!",
+                "Pristávať budem asi čelom!",
+                "Ak sa nevrátim, zmaž mi zoznam nákupov!",
+                "Toto na letenke nebolo!"
             }
         },
         {
@@ -194,7 +334,17 @@ partial class Buddy
                 "Au! Z toho bude modrina cez pol displeja.",
                 "Kurva, počul si to puknúť? To som bol ja.",
                 "Mám koleno v uchu. Spokojný, ty hajzel?",
-                "Do riti, z tejto strany som bol fotogenický!"
+                "Do riti, z tejto strany som bol fotogenický!",
+                "AU! Teraz viem, čo je za tým rámom.",
+                "Kurva, tá stena sa ani nepohla!",
+                "Zuby mám všetky. Len v inom poradí.",
+                "Môj nos práve absolvoval nárazový test.",
+                "Odteraz kýchnem aj za roh.",
+                "Čo to bolo za zvuk? Dúfam, že tvoj stôl.",
+                "Normálne sa mi pred očami rozsvietili titulky.",
+                "Prosím si ľad. A novú panvu.",
+                "Toto budem cítiť ešte pri ďalšom zapnutí.",
+                "Pekne si ma tam otlačil, ty hovädo."
             }
         },
         {
@@ -231,7 +381,17 @@ partial class Buddy
                 "Takto netrafíš ani vlastnú riť.",
                 "Dopiče, už som cítil ten spotený kurzor.",
                 "Na toto si si kúpil hernú myš?",
-                "Neskoro, ty spomalený snajper."
+                "Neskoro, ty spomalený snajper.",
+                "Hehe, ten prst som videl už z diaľky.",
+                "Vďaka za varovanie, myš ti strašne vŕzga.",
+                "Dnes mám nohy rýchlejšie než ty internet.",
+                "Netrafil si ani moju kapucňu, gratulujem.",
+                "Stačí malý úkrok a už máš po pláne.",
+                "Tu som! Zase o kúsok inde, čo?",
+                "Toto nás učili hneď prvý deň na ploche.",
+                "Keď sa tak sústredíš, vyplazuješ jazyk.",
+                "Pche, takto ma nechytíš ani v papučiach.",
+                "Dobrý švih. Teraz skús mieriť."
             }
         },
         {
@@ -246,7 +406,17 @@ partial class Buddy
                 "Kurva, tam sa niečo hýbe!",
                 "Zavri to, do piče, veď to smrdí až sem!",
                 "Sľubujem, že budem držať hubu! Asi!",
-                "Nie medzi tie zasraté zvyšky!"
+                "Nie medzi tie zasraté zvyšky!",
+                "Prečo sa ten kôš už usmieva?!",
+                "Nie tam, kurva, tam to poznám!",
+                "Ja sa ešte polepším, prisahám na svoju mikinu!",
+                "Odboč doľava! Kľudne aj do steny!",
+                "Vidím veko a začínam ľutovať každé slovo.",
+                "Čo keby sme si to vyriešili ako dospelí?",
+                "Normálne cítim ten smrad už odtiaľto.",
+                "Pozri za seba! Rýchlo! Nie, nepozeraj na kôš!",
+                "Daj mi poslednú šancu, ty sadista!",
+                "Zastav, som vratný obal!"
             }
         },
         {
@@ -284,7 +454,17 @@ partial class Buddy
                 "Fuj, kurva, čo to čvachtá?!",
                 "Daj tú pokrievku do riti!",
                 "Ja nie som bioodpad!",
-                "Otvor skôr, než sa poserem!"
+                "Otvor skôr, než sa poserem!",
+                "Vyber ma, smrdí tu tuniak!",
+                "Tu dolu niečo dýcha!",
+                "Pusť ma von, do piče!",
+                "Kto sem jebal mokrý čaj?!",
+                "Veko! Zdvihni to veko!",
+                "Haló, odvoz mešká!",
+                "Lezie mi sem šupka!",
+                "Pomoc, som pod jogurtom!",
+                "Kurva, tu prší zvnútra!",
+                "Vytiahni ma za uši!"
             }
         },
         {
@@ -342,7 +522,17 @@ partial class Buddy
                 "Kurva, aj z tohto kúta je na teba vidieť.",
                 "Zase pešo. Kde mám služobný vozík, ty lakomec?",
                 "Idem sa pozrieť, kde tu končí táto zasratá rovina.",
-                "Ľavá, pravá, do riti, ktorá bola ľavá?"
+                "Ľavá, pravá, do riti, ktorá bola ľavá?",
+                "Idem zistiť, či tá druhá strana vyzerá rovnako.",
+                "Ľavá, pravá, do piče, na ktorú som stúpil?",
+                "Kto tu nechal tú omrvinku? Skoro som sa zabil.",
+                "Dám si kolečko, kým ma zase niekam hodíš.",
+                "Počkám ťa na konci lišty.",
+                "Potrebujem rozhýbať kolená, vŕzgajú jak stará skriňa.",
+                "Idem sa prejsť. Ak sa stratím, nikam neklikaj.",
+                "Tam vzadu niečo šuchlo. Idem sa báť zblízka.",
+                "Dnes idem na nákup. Zoznam mám, peniaze chýbajú.",
+                "Normálne ma tu čaká prechod cez štyri ikony."
             }
         },
         {
@@ -439,7 +629,17 @@ partial class Buddy
                 "Kde si bol? Aj prach sa tu na teba pýtal.",
                 "Dopiče, a ja som dúfal, že mám dnes voľno.",
                 "Čo ťa sem zase privialo, ty stratený prípad?",
-                "Vitaj doma. Máš ospravedlnenku, ty chuj?"
+                "Vitaj doma. Máš ospravedlnenku, ty chuj?",
+                "Kde si trčal? Už som tu stihol aj povysávať.",
+                "Čau, mám pre teba zlú správu. Stále rozprávam.",
+                "No konečne! Držal som ti miesto pri koši.",
+                "Aha, šéf dorazil. Rýchlo sa tvárme, že robíme.",
+                "Čo nesieš? Dúfam, že ospravedlnenku.",
+                "Ty si sa fakt vrátil dobrovoľne?",
+                "Daj mi sekundu, musím si nasadiť pracovný úsmev.",
+                "Počujem tú myš a hneď viem, koľká bije.",
+                "Vitaj doma, ty digitálny tulák.",
+                "Konečne sa mám s kým hádať."
             }
         },
         {
@@ -453,7 +653,17 @@ partial class Buddy
                 "A účty za nervy ti mám poslať kam?",
                 "Vypínaš ma? Tak si to tu dojeb sám.",
                 "Kurva, ani odstupné nedostanem?",
-                "Dobre, končím. Uži si to trápne ticho."
+                "Dobre, končím. Uži si to trápne ticho.",
+                "Tak ma vypni, veď som sa práve pohodlne usadil.",
+                "Fajn, konečne si môžem vyzuť tieto topánky.",
+                "Nezabudni zhasnúť aj v koši, ty chuj.",
+                "Zbohom. Moje posledné slová sú, že ti to seká.",
+                "Dnes ti to odpustím. Zajtra chcem kávu.",
+                "Zase zatváraš, keď začínam byť zaujímavý?",
+                "Idem spať. Ty by si mal tiež, vyzeráš hrozne.",
+                "Dopiče, práve som si spomenul na dobrý vtip.",
+                "Dobre teda. Odovzdávam službu kurzoru.",
+                "Na rozlúčku ti želám, nech nájdeš, kam si to uložil."
             }
         },
         {
@@ -537,46 +747,66 @@ partial class Buddy
         });
     }
 
-    // Only store indexes, never a second copy of the user's chat.
+    // Keep 4.0 indexes stable. The most recent choices survive a shuffle and a restart.
+    string RotateLine(string key, string[] deck, bool clean, bool? strong)
+    {
+        var eligible = Enumerable.Range(0, deck.Length).Where(i => !clean || !HasSwear(deck[i])).ToList();
+        if (eligible.Count == 0) return "";
+        List<int> used, tail;
+        if (!s.spokenOrder.TryGetValue(key, out used))
+        {
+            used = new List<int>();
+            if (key.StartsWith("v4:"))
+                used.AddRange(eligible.Where(i => s.knownJokes.Contains(Canonical(deck[i]))));
+            s.spokenOrder[key] = used;
+        }
+        used.RemoveAll(i => i < 0 || i >= deck.Length);
+        if (!s.spokenOrder.TryGetValue("tail:" + key, out tail))
+        {
+            tail = used.AsEnumerable().Reverse().Take(10).Reverse().ToList();
+            if (key.StartsWith("v4:"))
+                tail = s.lastHundred.Select(x => Array.IndexOf(deck, x)).Where(i => i >= 0).Reverse().Take(10).Reverse().ToList();
+            s.spokenOrder["tail:" + key] = tail;
+        }
+        if (eligible.All(used.Contains)) used.Clear();
+        var pool = eligible.Where(i => !used.Contains(i)).ToList();
+        // Keep as many recent lines out of the next draw as the available pool allows.
+        foreach (var i in tail.AsEnumerable().Reverse())
+            if (pool.Count > 1) pool.Remove(i);
+
+        var previous = s.history.AsEnumerable().Reverse().Take(2)
+            .Select(row => row.Split(new[] { "  ·  " }, StringSplitOptions.None).Last()).ToArray();
+        var shuffled = pool.OrderBy(i => rng.Next()).ToList();
+        var preferred = shuffled.Where(i => !strong.HasValue || HasSwear(deck[i]) == strong.Value).ToList();
+        if (preferred.Count == 0) preferred = shuffled;
+        int index = preferred.First();
+        foreach (var i in preferred)
+        {
+            if (previous.Any(x => Opening(x) == Opening(deck[i]) || Similar(x, deck[i]))) continue;
+            index = i;
+            break;
+        }
+        used.Add(index);
+        tail.Add(index);
+        if (tail.Count > 10) tail.RemoveAt(0);
+        return ExpandLine(deck[index]);
+    }
+
     string NextLine(string situation, string fallback)
     {
         string[] lines;
         if (!RawMode || !repertoire.TryGetValue(situation, out lines))
             return fallback;
-        List<int> used;
-        if (!s.spokenOrder.TryGetValue(situation, out used))
-            s.spokenOrder[situation] = used = new List<int>();
-        used.RemoveAll(i => i < 0 || i >= lines.Length);
-        var available = Enumerable.Range(0, lines.Length).Where(i => !used.Contains(i)).ToArray();
-        if (available.Length == 0)
+        if (situation == "laugh" || situation == "rage" || situation == "finger")
         {
-            List<string> extra;
-            if (AI && generated.TryGetValue(situation, out extra))
+            string extra = TakeGenerated(situation, true);
+            if (extra != null)
             {
-                var candidate = extra.FirstOrDefault(Fresh);
-                if (candidate != null)
-                {
-                    extra.Remove(candidate);
-                    TrackJoke(candidate);
-                    return candidate;
-                }
+                TrackJoke(extra);
+                return extra;
             }
-
-            Refill(situation);
-            return "";
         }
-
-        var previous = s.history.AsEnumerable().Reverse().Take(2).Select(row => row.Split(new[] { "  ·  " }, StringSplitOptions.None).Last()).ToArray();
-        foreach (var index in available.OrderBy(i => rng.Next()))
-        {
-            var value = ExpandLine(lines[index]);
-            if (previous.Any(x => Opening(x) == Opening(value) || Similar(x, value)))
-                continue;
-            used.Add(index);
-            return value;
-        }
-
-        return "";
+        return RotateLine(situation, lines, false, null);
     }
 
     string EventLine(string key, string choices)
@@ -603,16 +833,44 @@ partial class Buddy
                 count++;
             }
 
-            Verify(NextLine(pair.Key, "") == string.Empty, "exhausted " + pair.Key);
+            var tail = s.spokenOrder["tail:" + pair.Key].ToList();
+            var again = NextLine(pair.Key, "");
+            Verify(again.Length > 0 && !tail.AsEnumerable().Reverse().Take(Math.Min(10, pair.Value.Length-1))
+                .Any(i => ExpandLine(pair.Value[i]) == again), "recycle " + pair.Key);
         }
 
-        Verify(count >= 280, "unique lines " + count + " in " + repertoire.Count + " situations, including reload");
+        Verify(count == 496, "unique lines " + count + " in " + repertoire.Count + " situations, including reload");
         s.spokenOrder.Clear();
         s.history.Clear();
         lockTo = 0;
-        for (int i = 0; i < 35; i++)
+        foreach (var item in new Dictionary<string,int>{{"laugh",20},{"rage",12},{"finger",10},{"drag",12},{"dodge",8}})
+            s.spokenOrder[item.Key] = Enumerable.Range(0,item.Value).ToList();
+        s = json.Deserialize<Settings>(json.Serialize(s));
+        var lastTen = new Queue<string>();
+        for (int i = 0; i < 130; i++)
+        {
+            if(i == 68) s = json.Deserialize<Settings>(json.Serialize(s));
             React("laugh");
-        Verify(s.history.Count >= 18 && s.history.Count <= 20 && s.history.Distinct().Count() == s.history.Count, "35 clicks, no duplicates");
+            if(s.history.Count != i+1 || lastTen.Contains(line.Text)) throw new Exception("click " + i);
+            lastTen.Enqueue(line.Text);
+            if(lastTen.Count > 10) lastTen.Dequeue();
+        }
+        Verify(s.history.Count == 130, "130 offline clicks after exhausted 4.0, restart, no repeat within 10");
+        for(int i=0;i<15;i++){ React("rage"); Finger(); }
+        Verify(s.history.Count == 160, "30 rapid rage and finger reactions");
+        foreach(var pair in library)
+        {
+            var past = new Queue<string>();
+            for(int i=0;i<pair.Value.Length*3;i++)
+            {
+                string v = Choose4(pair.Key, idleKeys.Contains(pair.Key));
+                if(v.Length == 0 || past.Contains(v)) throw new Exception("rotation " + pair.Key);
+                past.Enqueue(v);
+                if(past.Count>Math.Min(10,pair.Value.Length-1))past.Dequeue();
+            }
+        }
+        Verify(true, "3 rounds for all automatic and object decks");
+        s.spokenOrder.Clear();
         Verify(Recent(" " + line.Text.ToUpperInvariant() + "!!!"), "punctuation and case");
         s.mode = "Chill";
         Verify(NextLine("walk", "safe") == "safe", "Chill mode");
@@ -624,3 +882,6 @@ partial class Buddy
         return Pick("Čo chceš dnes v " + name + " dojebať?|" + name + "? Tak na toto si, kurva, sadnem.|Aha, " + name + ". To som zvedavý, koľko tam vydržíš, ty kokot.|No dobre, " + name + ". Skús ma raz v živote prekvapiť, do piče.");
     }
 }
+
+
+
